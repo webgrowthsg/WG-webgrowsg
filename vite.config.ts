@@ -14,7 +14,7 @@ export default defineConfig({
     formatting: "none",
     dirStyle: "nested",
     rootContainerId: "root",
-  },
+  }, 
   build: {
     outDir: "dist",
     cssMinify: true,
